@@ -1,0 +1,8 @@
+# Autorise tous les moteurs de recherche à explorer le site
+User-agent: *
+Allow: /
+
+# Script d'envoi du formulaire : rien à indexer
+Disallow: /send-mail.php
+
+Sitemap: https://dicina.fr/sitemap.xml

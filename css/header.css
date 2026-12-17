@@ -1,0 +1,315 @@
+/* ========================================
+   DICINA — HEADER
+======================================== */
+
+.header {
+    position: fixed;
+    inset: 0 0 auto 0;
+    z-index: 1000;
+    background: rgba(251, 248, 243, 0.9);
+    backdrop-filter: saturate(1.4) blur(14px);
+    -webkit-backdrop-filter: saturate(1.4) blur(14px);
+    border-bottom: 1px solid transparent;
+    transition:
+        background var(--transition),
+        border-color var(--transition),
+        box-shadow var(--transition);
+}
+
+/* Bandeau 4 couleurs : la signature du logo */
+.header::before {
+    content: "";
+    display: block;
+    height: 4px;
+    background: var(--stripe);
+}
+
+.header.header-scrolled {
+    background: rgba(251, 248, 243, 0.97);
+    border-color: var(--line);
+    box-shadow: 0 10px 30px -20px rgba(34, 31, 32, 0.35);
+}
+
+.header .container {
+    height: var(--header-height);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.logo {
+    display: inline-flex;
+    flex-shrink: 0;
+    border-radius: 6px;
+}
+
+.logo img {
+    width: auto;
+    height: 48px;
+}
+
+/* ---- Navigation ---- */
+
+.navbar {
+    margin-left: auto;
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    list-style: none;
+}
+
+.navbar a {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 16px;
+    border-radius: var(--radius-pill);
+    color: var(--ink);
+    font-size: 0.97rem;
+    font-weight: 550;
+    text-decoration: none;
+    transition:
+        background var(--transition),
+        color var(--transition);
+}
+
+.navbar a:hover {
+    background: rgba(34, 31, 32, 0.06);
+}
+
+/* Lien actif : un petit arc sous le lien, couleur de l'univers */
+.navbar a.active {
+    color: var(--accent-deep);
+}
+
+.navbar a.active::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 4px;
+    width: 14px;
+    height: 7px;
+    border: 2.5px solid var(--accent);
+    border-top: none;
+    border-radius: 0 0 14px 14px;
+    transform: translateX(-50%);
+}
+
+/* ---- Bouton "Où nous trouver" ---- */
+
+.btn-map {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 48px;
+    padding: 0 22px;
+    flex-shrink: 0;
+    border-radius: var(--radius-pill);
+    background: var(--ink);
+    color: var(--white);
+    font-size: 0.92rem;
+    font-weight: 650;
+    text-decoration: none;
+    transition:
+        background var(--transition),
+        transform var(--transition);
+}
+
+.btn-map::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.12);
+}
+
+.btn-map:hover {
+    background: var(--accent-deep);
+    transform: translateY(-1px);
+}
+
+.btn-map:hover::before {
+    background: var(--white);
+}
+
+/* ---- Burger ---- */
+
+.menu-toggle {
+    display: none;
+    position: relative;
+    z-index: 1100;
+    width: 48px;
+    height: 48px;
+    border: 1px solid var(--line-strong);
+    border-radius: 50%;
+    background: var(--white);
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 18px;
+    height: 2px;
+    margin: 4px auto;
+    border-radius: 2px;
+    background: var(--ink);
+    transition:
+        transform var(--transition),
+        opacity var(--transition);
+}
+
+/* ========================================
+   TABLETTE / MOBILE
+======================================== */
+
+@media (max-width: 1080px) {
+
+    .navbar a {
+        padding: 0 11px;
+        font-size: 0.93rem;
+    }
+
+}
+
+@media (max-width: 960px) {
+
+    :root {
+        --header-height: 72px;
+    }
+
+    /* backdrop-filter créerait un bloc conteneur pour le menu fixe */
+    .header,
+    .header.header-scrolled {
+        background: var(--paper);
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+    }
+
+    .logo {
+        position: relative;
+        z-index: 1100; /* reste visible au-dessus du menu ouvert */
+    }
+
+    .logo img {
+        height: 40px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .btn-map {
+        display: none;
+    }
+
+    .navbar {
+        position: fixed;
+        inset: 0;
+        z-index: 1050;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: calc(var(--header-height) + 40px) var(--gutter) 48px;
+        background: var(--paper);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-12px);
+        transition:
+            opacity 0.35s var(--ease-out),
+            transform 0.35s var(--ease-out),
+            visibility 0.35s;
+    }
+
+    /* Grand motif d'arcs en fond du menu */
+    .navbar::before {
+        content: "";
+        position: absolute;
+        right: -60px;
+        bottom: -40px;
+        width: 360px;
+        height: 210px;
+        background: var(--arcs-mark) no-repeat center / contain;
+        opacity: 0.18;
+        pointer-events: none;
+    }
+
+    .navbar.active {
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+    }
+
+    .navbar li {
+        border-bottom: 1px solid var(--line);
+    }
+
+    .navbar a {
+        display: flex;
+        justify-content: space-between;
+        min-height: 68px;
+        padding: 0 4px;
+        border-radius: 0;
+        font-size: clamp(1.6rem, 6vw, 2.2rem);
+        font-weight: 750;
+        font-stretch: 92%;
+        letter-spacing: -0.02em;
+    }
+
+    .navbar a:hover {
+        background: none;
+        color: var(--accent-deep);
+    }
+
+    .navbar a::before {
+        content: "→";
+        order: 2;
+        font-size: 1.2rem;
+        color: var(--accent);
+        opacity: 0;
+        transform: translateX(-8px);
+        transition: var(--transition);
+    }
+
+    .navbar a:hover::before,
+    .navbar a.active::before {
+        opacity: 1;
+        transform: none;
+    }
+
+    .navbar a.active::after {
+        display: none;
+    }
+
+    .menu-toggle.active span:nth-child(1) {
+        transform: translateY(6px) rotate(45deg);
+    }
+
+    .menu-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle.active span:nth-child(3) {
+        transform: translateY(-6px) rotate(-45deg);
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .navbar {
+        transition: none;
+    }
+
+}

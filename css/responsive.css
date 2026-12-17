@@ -1,0 +1,302 @@
+/* ========================================
+   DICINA — RESPONSIVE
+   1100px : petits écrans de bureau
+    900px : tablettes
+    640px : mobiles
+======================================== */
+
+@media (max-width: 1100px) {
+
+    .filiere-grid,
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .history-timeline {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .shops-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .shops-map,
+    .map-placeholder,
+    #dicina-map {
+        min-height: 440px;
+    }
+
+    .shops-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 900px) {
+
+    /* Tout passe sur une colonne */
+    .intro-grid,
+    .philosophy-grid,
+    .history-story-grid,
+    .history-philosophy-grid,
+    .pro-products-grid,
+    .dairy-products-grid,
+    .dairy-territory-grid,
+    .dairy-shop-grid,
+    .contact-place-grid,
+    .contact-dairy-grid,
+    .shop-detail-grid,
+    .shop-detail-story-grid,
+    .butcheries-story-grid,
+    .recipes-philosophy-grid,
+    .product-feature,
+    .news-feature-card,
+    .recipe-feature-card,
+    .farm-intro-grid,
+    .history-intro-grid,
+    .products-intro-grid,
+    .pro-intro-grid,
+    .knowhow-intro-grid,
+    .butcheries-intro-grid,
+    .dairy-intro-grid,
+    .contact-form-grid,
+    .knowhow-block {
+        grid-template-columns: 1fr;
+    }
+
+    /* L'image passe toujours au-dessus du texte */
+    :is(.history-philosophy-grid, .pro-products-grid, .dairy-territory-grid, .contact-dairy-grid, .shop-detail-grid, .recipes-philosophy-grid) > :last-child {
+        order: -1;
+    }
+
+    .intro-image,
+    .philosophy-image,
+    .history-story-image,
+    .history-philosophy-image,
+    .pro-products-image,
+    .dairy-products-image,
+    .dairy-territory-image,
+    .dairy-shop-image,
+    .contact-place-image,
+    .contact-dairy-image,
+    .shop-detail-image,
+    .shop-detail-story-image,
+    .butcheries-story-image,
+    .recipes-philosophy-image {
+        aspect-ratio: 4 / 3;
+        border-radius: var(--radius-lg);
+    }
+
+    .news-feature-card,
+    .recipe-feature-card {
+        padding: 14px 14px 32px;
+    }
+
+    :is(.news-feature-content, .recipe-feature-content) {
+        padding: 0 14px;
+    }
+
+    :is(.farm-intro-text, .history-intro-content, .products-intro-text, .pro-intro-text, .knowhow-intro-text, .butcheries-intro-content, .dairy-intro-content) {
+        padding-top: 28px;
+    }
+
+    .animals-grid,
+    .news-grid,
+    .news-list-grid,
+    .recipes-grid,
+    .butcheries-grid,
+    .shop-products-grid,
+    .pro-services-grid,
+    .dairy-process-grid,
+    .contact-butchery-grid,
+    .pro-targets-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* En-têtes : empilés */
+    .filiere-header,
+    .products-preview-header,
+    .shops-header,
+    .news-header,
+    .animals-header,
+    .news-list-header,
+    .recipes-list-header,
+    .pro-services-header,
+    .dairy-process-header,
+    .shop-products-header,
+    .other-shops-header,
+    .product-category-header,
+    .contact-section-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    /* Bandeaux : empilés */
+    .butcheries-laiterie-inner,
+    .dairy-butchery-inner,
+    .recipes-products-inner,
+    .contact-pro-inner,
+    .pro-contact-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    /* Savoir-faire */
+    .knowhow-block {
+        min-height: 0;
+    }
+
+    .knowhow-block-image {
+        aspect-ratio: 4 / 3;
+    }
+
+    .knowhow-block-reverse .knowhow-block-image {
+        order: 0;
+    }
+
+    .knowhow-block-content {
+        padding: 56px var(--gutter) 72px;
+    }
+
+    .knowhow-block-content::after {
+        right: var(--gutter);
+        top: 56px;
+    }
+
+    /* Territoire : image puis carte qui chevauche */
+    .territory-section {
+        display: block;
+    }
+
+    .territory-image {
+        height: 420px;
+        margin-left: var(--gutter);
+        border-radius: var(--radius-lg) 0 0 var(--radius-lg);
+    }
+
+    .territory-content {
+        margin: -90px var(--gutter) 0;
+    }
+
+    .contact-form-intro {
+        position: static;
+    }
+
+    .farm-overlay {
+        background: linear-gradient(180deg, rgba(26, 23, 24, 0.2) 0%, rgba(26, 23, 24, 0.85) 100%);
+    }
+
+    .farm-image {
+        align-items: flex-end;
+    }
+
+}
+
+@media (max-width: 640px) {
+
+    .filiere-grid,
+    .animals-grid,
+    .news-grid,
+    .news-list-grid,
+    .recipes-grid,
+    .butcheries-grid,
+    .shop-products-grid,
+    .pro-services-grid,
+    .dairy-process-grid,
+    .contact-butchery-grid,
+    .pro-targets-grid,
+    .product-category-grid,
+    .history-timeline,
+    .shops-list,
+    .other-shops-grid,
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    /* Tuiles produits : 2 colonnes compactes */
+    .products-grid {
+        gap: 12px;
+    }
+
+    .product-item {
+        aspect-ratio: 4 / 5;
+        border-radius: var(--radius-md);
+    }
+
+    .product-overlay {
+        padding: 16px;
+    }
+
+    .product-overlay::before {
+        width: 32px;
+        height: 16px;
+        border-width: 5px;
+        margin-bottom: 10px;
+    }
+
+    .product-overlay span {
+        display: none;
+    }
+
+    .hero {
+        min-height: max(600px, 92svh);
+    }
+
+    .hero::after {
+        top: calc(var(--header-height) + 28px);
+        right: -22vw;
+        bottom: auto;
+        width: 72vw;
+        opacity: 0.55;
+    }
+
+    .hero-buttons,
+    .final-cta-buttons,
+    .shop-detail-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons > a,
+    .final-cta-buttons > a,
+    .shop-detail-buttons > a,
+    .contact-form .btn-primary,
+    :is(.butcheries-laiterie-inner, .dairy-butchery-inner, .recipes-products-inner, .contact-pro-inner, .pro-contact-inner, .products-find-content) > .btn-primary {
+        width: 100%;
+    }
+
+    .page-hero {
+        min-height: 420px;
+    }
+
+    .shop-info-item,
+    .contact-detail,
+    .dairy-shop-info > div {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+
+    .shop-card,
+    .other-shop-card {
+        padding: 22px 20px;
+    }
+
+    .territory-image {
+        height: 340px;
+    }
+
+    .territory-content {
+        margin-top: -60px;
+        padding: 36px 26px;
+    }
+
+    .farm-story-image {
+        border-radius: var(--radius-lg);
+    }
+
+    .contact-form {
+        padding: 24px 20px;
+        border-radius: var(--radius-lg);
+    }
+
+}

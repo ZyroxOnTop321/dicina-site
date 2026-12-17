@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO -->
+    <title>DICINA — De nos élevages à vos assiettes</title>
+    <meta name="description" content="Maison DICINA, éleveur du goût et du bon : ferme à Ourches, boucheries à Romans-sur-Isère, Crest et Grillon, Laiterie du Mont-Aiguille à Clelles.">
+    <link rel="canonical" href="https://dicina.fr/">
+    <meta name="theme-color" content="#fbf8f3">
+
+    <!-- Icônes -->
+    <link rel="icon" href="favicon.ico" sizes="48x48">
+    <link rel="icon" href="favicon/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="favicon/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+
+    <!-- Partage sur les réseaux sociaux (Open Graph) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Maison DICINA">
+    <meta property="og:title" content="DICINA — De nos élevages à vos assiettes">
+    <meta property="og:description" content="Maison DICINA, éleveur du goût et du bon : ferme à Ourches, boucheries à Romans-sur-Isère, Crest et Grillon, Laiterie du Mont-Aiguille à Clelles.">
+    <meta property="og:url" content="https://dicina.fr/">
+    <meta property="og:image" content="https://dicina.fr/assets/images/og/og-dicina.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Vue aérienne de la Ferme DICINA à Ourches, avec le logo Maison DICINA">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /SEO -->
+
+    <link rel="stylesheet" href="css/style.css">
+    <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+</head>
+
+<body>
+
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <header class="header">
+
+        <div class="container">
+
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo/logo_Dicina.svg" width="231" height="65" alt="Logo DICINA">
+            </a>
+
+            <nav class="navbar" id="main-nav" aria-label="Navigation principale">
+                <ul>
+                    <li><a href="pages/ferme.html">La ferme</a></li>
+                    <li><a href="pages/savoir-faire.html">Savoir-faire</a></li>
+                    <li><a href="pages/produits.html">Produits</a></li>
+                    <li><a href="pages/boucheries/index.html">Boucheries</a></li>
+                    <li><a href="pages/laiterie/index.html">Laiterie</a></li>
+                    <li><a href="pages/contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <a href="pages/boucheries/index.html" class="btn-map">
+                Où nous trouver
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Ouvrir le menu"
+                aria-expanded="false"
+                aria-controls="main-nav"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+    </header>
+
+<main id="contenu">
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="subtitle">Ferme • Boucheries • Laiterie</p>
+
+            <h1>De nos élevages à vos assiettes.</h1>
+
+            <p class="description">
+                Éleveurs, producteurs et artisans, nous faisons vivre notre savoir-faire
+                au cœur de la Drôme et du Vercors.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="pages/histoire.html" class="btn-primary">Découvrir DICINA</a>
+                <a href="pages/boucheries/index.html" class="btn-secondary">Nos boutiques</a>
+            </div>
+
+        </div>
+
+   </section>
+
+   <!-- Présentation DICINA -->
+    <section class="intro section">
+
+        <div class="container intro-grid">
+
+            <div class="intro-image">
+                <img 
+                    src="assets/images/animaux/Cochons.jpg" 
+                    alt="La Ferme Dicina à Ourches"
+                >
+            </div>
+
+            <div class="intro-content">
+
+                <p class="section-label">DICINA</p>
+
+                <h2>
+                    Une histoire de terroir,
+                    d'animaux et de savoir-faire.
+                </h2>
+
+                <p>
+                    DICINA rassemble plusieurs métiers autour d'une même
+                    envie : proposer des produits de qualité, issus de notre
+                    territoire et de notre travail.
+                </p>
+
+                <p>
+                    De la ferme d'Ourches aux boucheries de Romans-sur-Isère,
+                    Crest et Grillon, jusqu'à la Laiterie du Mont-Aiguille,
+                    nous faisons vivre nos savoir-faire au quotidien.
+                </p>
+
+                <a href="pages/histoire.html" class="text-link">
+                    Découvrir notre histoire
+                    <span aria-hidden="true">→</span>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Notre filière -->
+    <section class="filiere section">
+
+        <div class="container">
+
+            <div class="filiere-header">
+
+                <div>
+                    <p class="section-label">Notre savoir-faire</p>
+
+                    <h2>
+                        De la ferme<br>
+                        à votre table.
+                    </h2>
+                </div>
+
+                <p class="filiere-intro">
+                    Chez DICINA, nous faisons vivre plusieurs métiers
+                    autour d'une même volonté : travailler des produits
+                    de qualité et valoriser notre territoire.
+                </p>
+
+            </div>
+
+
+            <div class="filiere-grid">
+
+                <!-- Élever -->
+                <article class="filiere-card">
+
+                    <div class="filiere-card-image">
+                        <img 
+                            src="assets/images/animaux/Brebis_calins.jpg"
+                            alt="Élevage à la Ferme Dicina"
+                        >
+                    </div>
+
+                    <div class="filiere-card-content">
+
+                        <span class="filiere-number">01</span>
+
+                        <h3>Élever</h3>
+
+                        <p>
+                            Des animaux élevés au cœur de notre ferme,
+                            dans le respect de leur rythme et de notre
+                            territoire.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Transformer -->
+                <article class="filiere-card">
+
+                    <div class="filiere-card-image">
+                        <img 
+                            src="assets/images/boucheries/crest/Boucher.jpg"
+                            alt="Travail de la viande chez Dicina"
+                        >
+                    </div>
+
+                    <div class="filiere-card-content">
+
+                        <span class="filiere-number">02</span>
+
+                        <h3>Transformer</h3>
+
+                        <p>
+                            Nos bouchers travaillent les viandes avec
+                            précision et savoir-faire pour vous proposer
+                            des produits préparés sur place.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Fabriquer -->
+                <article class="filiere-card">
+
+                    <div class="filiere-card-image">
+                        <img 
+                            src="assets/images/laiterie/laiterie_du_mont_aiguille_fabrication1.jpeg"
+                            alt="Fabrication des produits laitiers"
+                        >
+                    </div>
+
+                    <div class="filiere-card-content">
+
+                        <span class="filiere-number">03</span>
+
+                        <h3>Fabriquer</h3>
+
+                        <p>
+                            À la Laiterie du Mont-Aiguille, le lait devient
+                            fromages, yaourts et autres produits laitiers.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Partager -->
+                <article class="filiere-card">
+
+                    <div class="filiere-card-image">
+                        <img src="assets/images/laiterie/magasin.jpg" alt="Une boutique Dicina">
+                    </div>
+
+                    <div class="filiere-card-content">
+
+                        <span class="filiere-number">04</span>
+
+                        <h3>Partager</h3>
+
+                        <p>
+                            Retrouvez nos produits dans nos boucheries
+                            et à la Laiterie du Mont-Aiguille.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Produits -->
+    <section class="products-preview section">
+    
+        <div class="container">
+        
+            <div class="products-preview-header">
+            
+                <div>
+                    <p class="section-label">Nos produits</p>
+                
+                    <h2>
+                        Le goût du vrai.
+                    </h2>
+                </div>
+            
+                <a href="pages/produits.html" class="text-link">
+                    Découvrir nos produits
+                    <span aria-hidden="true">→</span>
+                </a>
+            
+            </div>
+        
+        
+            <div class="products-grid">
+            
+                <a href="pages/produits.html" class="product-item">
+                
+                    <img 
+                        src="assets/images/produits/viande.jpg"
+                        alt="Viandes Dicina"
+                    >
+                
+                    <div class="product-overlay">
+                        <h3>Viandes</h3>
+                        <span>Découvrir →</span>
+                    </div>
+                
+                </a>
+            
+            
+                <a href="pages/produits.html" class="product-item">
+                
+                    <img 
+                        src="assets/images/produits/charcuterie.jpg"
+                        alt="Charcuteries Dicina"
+                    >
+                
+                    <div class="product-overlay">
+                        <h3>Charcuteries</h3>
+                        <span>Découvrir →</span>
+                    </div>
+                
+                </a>
+            
+            
+                <a href="pages/produits.html" class="product-item">
+                
+                    <img 
+                        src="assets/images/produits/fromages.jpg"
+                        alt="Fromages de la Laiterie du Mont-Aiguille"
+                    >
+                
+                    <div class="product-overlay">
+                        <h3>Fromages</h3>
+                        <span>Découvrir →</span>
+                    </div>
+                
+                </a>
+            
+            
+                <a href="pages/produits.html" class="product-item">
+                
+                    <img 
+                        src="assets/images/produits/produits-laitiers.jpg"
+                        alt="Produits laitiers"
+                    >
+                
+                    <div class="product-overlay">
+                        <h3>Produits laitiers</h3>
+                        <span>Découvrir →</span>
+                    </div>
+                
+                </a>
+            
+            </div>
+        
+        </div>
+    
+    </section>
+
+    <!-- Nos boutiques -->
+    <section class="shops-preview section">
+
+        <div class="container">
+
+            <div class="shops-header">
+
+                <div>
+                    <p class="section-label">Où nous trouver</p>
+
+                    <h2>
+                        Retrouvez-nous<br>
+                        près de chez vous.
+                    </h2>
+                </div>
+
+                <p>
+                    Retrouvez les produits DICINA dans nos boucheries
+                    et à la Laiterie du Mont-Aiguille.
+                </p>
+
+            </div>
+
+
+            <div class="shops-layout">
+
+                <!-- Carte -->
+                <div class="shops-map">
+
+                    <div
+                        class="map-placeholder"
+                        id="dicina-map"
+                        aria-label="Carte des établissements DICINA"
+                    ></div>
+
+                </div>
+
+
+                <!-- Liste -->
+                <div class="shops-list">
+
+                    <a href="pages/boucheries/romans.html" class="shop-card">
+
+                        <div>
+                            <span class="shop-type">Boucherie Dicina</span>
+
+                            <h3>Romans-sur-Isère</h3>
+
+                            <p>
+                                Découvrez notre boucherie et
+                                retrouvez nos produits.
+                            </p>
+                        </div>
+
+                        <span class="shop-arrow" aria-hidden="true">↗</span>
+
+                    </a>
+
+
+                    <a href="pages/boucheries/crest.html" class="shop-card">
+
+                        <div>
+                            <span class="shop-type">Boucherie Dicina</span>
+
+                            <h3>Crest</h3>
+
+                            <p>
+                                Notre boucherie au cœur de la Drôme.
+                            </p>
+                        </div>
+
+                        <span class="shop-arrow" aria-hidden="true">↗</span>
+
+                    </a>
+
+
+                    <a href="pages/boucheries/grillon.html" class="shop-card">
+
+                        <div>
+                            <span class="shop-type">Boucherie Dicina</span>
+
+                            <h3>Grillon</h3>
+
+                            <p>
+                                Retrouvez nos viandes et nos
+                                préparations artisanales.
+                            </p>
+                        </div>
+
+                        <span class="shop-arrow" aria-hidden="true">↗</span>
+
+                    </a>
+
+
+                    <a href="pages/laiterie/index.html" class="shop-card">
+
+                        <div>
+                            <span class="shop-type">Laiterie du Mont-Aiguille</span>
+
+                            <h3>Clelles</h3>
+
+                            <p>
+                                Fromages, yaourts et produits
+                                laitiers fabriqués dans le Trièves.
+                            </p>
+                        </div>
+
+                        <span class="shop-arrow" aria-hidden="true">↗</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- La ferme -->
+    <section class="farm-preview">
+
+        <div class="farm-image">
+
+            <img
+                src="assets/images/ferme/2019-06-DMB-Drone-2.jpg"
+                alt="La Ferme Dicina à Ourches"
+            >
+
+            <div class="farm-overlay"></div>
+
+            <div class="farm-content">
+
+                <p class="section-label">
+                    La Ferme Dicina
+                </p>
+
+                <h2>
+                    Bienvenue<br>
+                    à la ferme.
+                </h2>
+
+                <p>
+                    Venez découvrir notre quotidien, nos animaux
+                    et notre métier d'éleveur à Ourches.
+                </p>
+
+                <a href="pages/ferme.html" class="btn-primary">
+                    Découvrir la ferme
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="news-preview section">
+        <div class="container">
+
+            <div class="news-header">
+                <div>
+                    <p class="section-label">Actualités</p>
+                    <h2>La vie de DICINA.</h2>
+                </div>
+
+                <a href="pages/actualites.html" class="text-link">
+                    Toutes les actualités
+                    <span aria-hidden="true">→</span>
+                </a>
+            </div>
+
+            <div class="news-grid">
+
+                <article class="news-card">
+                    <a href="pages/actualites.html" class="news-image">
+                        <img src="assets/images/ferme/2019-06-DMB-Drone-1.jpg"
+                             alt="Actualité de la Ferme Dicina">
+                    </a>
+
+                    <div class="news-content">
+                        <span class="news-date">À LA FERME</span>
+                        <h3>Les nouvelles de la ferme</h3>
+                        <p>
+                            Retrouvez les dernières nouvelles de nos élevages,
+                            de nos équipes et de notre quotidien.
+                        </p>
+
+                        <a href="pages/actualites.html" class="text-link">
+                            Lire l'article <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+                </article>
+
+
+                <article class="news-card">
+                    <a href="pages/actualites.html" class="news-image">
+                        <img src="assets/images/test/saisons.jpg"
+                             alt="Produits Dicina">
+                    </a>
+
+                    <div class="news-content">
+                        <span class="news-date">NOS PRODUITS</span>
+                        <h3>Au fil des saisons</h3>
+                        <p>
+                            Découvrez les produits, nouveautés et savoir-faire
+                            qui rythment l'année chez DICINA.
+                        </p>
+
+                        <a href="pages/actualites.html" class="text-link">
+                            Lire l'article <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+                </article>
+
+
+                <article class="news-card">
+                    <a href="pages/actualites.html" class="news-image">
+                        <img src="assets/images/laiterie/vitrine.jpeg"
+                             alt="Équipe Dicina">
+                    </a>
+
+                    <div class="news-content">
+                        <span class="news-date">DICINA</span>
+                        <h3>Une histoire qui continue</h3>
+                        <p>
+                            Les projets, les rencontres et les femmes et hommes
+                            qui font vivre DICINA au quotidien.
+                        </p>
+
+                        <a href="pages/actualites.html" class="text-link">
+                            Lire l'article <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="territory-section">
+
+    <div class="territory-image">
+        <img
+            src="assets/images/ferme/Panoramic.jpg"
+            alt="Le territoire autour de la Ferme Dicina"
+        >
+    </div>
+
+    <div class="territory-content">
+        <p class="section-label">Notre territoire</p>
+
+        <h2>
+            Là où notre<br>
+            histoire prend racine.
+        </h2>
+
+        <p class="territory-text">
+            De la Drôme au Vercors, jusqu'au Trièves, notre activité
+            s'inscrit dans un territoire que nous connaissons,
+            que nous parcourons et que nous faisons vivre au quotidien.
+        </p>
+
+        <div class="territory-places">
+            <span>Drôme</span>
+            <span>Vercors</span>
+            <span>Trièves</span>
+        </div>
+
+        <a href="pages/histoire.html" class="territory-link">
+            Découvrir notre histoire
+            <span aria-hidden="true">↗</span>
+        </a>
+    </div>
+
+</section>
+
+    </section>
+
+    <section class="final-cta">
+
+        <div class="final-cta-content">
+
+            <p class="section-label">
+                DICINA
+            </p>
+
+            <h2>
+                Venez découvrir<br>
+                notre univers.
+            </h2>
+
+            <p>
+                À la ferme, dans nos boucheries ou à la
+                Laiterie du Mont-Aiguille.
+            </p>
+
+            <div class="final-cta-buttons">
+
+                <a href="pages/boucheries/index.html" class="btn-primary">
+                    Où nous trouver
+                </a>
+
+                <a href="pages/contact.html" class="btn-secondary">
+                    Nous contacter
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-main">
+
+                <div class="footer-brand">
+
+                    <img
+                    src="assets/images/logo/logo-dicina-negatif.svg" width="231" height="65"
+                    alt="Logo Dicina"
+                    >
+
+                    <p>
+                        De nos élevages à vos assiettes.
+                    </p>
+
+                    <ul class="footer-social" aria-label="Suivez-nous sur les réseaux sociaux">
+                        <li><a href="https://www.facebook.com/boucheries.maison.dicina" target="_blank" rel="noopener">Facebook boucheries</a></li>
+                        <li><a href="https://www.instagram.com/boucheries_maison_dicina/" target="_blank" rel="noopener">Instagram boucheries</a></li>
+                        <li><a href="https://www.facebook.com/profile.php?id=61595944405469" target="_blank" rel="noopener">Facebook laiterie</a></li>
+                        <li><a href="https://www.instagram.com/laiterie_du_mont_aiguille/" target="_blank" rel="noopener">Instagram laiterie</a></li>
+                        <li><a href="https://www.tiktok.com/@maison_dicina" target="_blank" rel="noopener">TikTok</a></li>
+                    </ul>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>DICINA</h3>
+
+                    <ul>
+                        <li>
+                            <a href="pages/histoire.html">
+                            Notre histoire
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="pages/ferme.html">
+                                La ferme
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="pages/savoir-faire.html">
+                                Savoir-faire
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="pages/produits.html">
+                                Produits
+                            </a>
+                        </li>
+                    </ul>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>Nos lieux</h3>
+
+                    <ul>
+                        <li>
+                            <a href="pages/boucheries/index.html">
+                                Boucheries
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="pages/boucheries/romans.html">
+                                Romans-sur-Isère
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="pages/boucheries/crest.html">
+                                Crest
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="pages/boucheries/grillon.html">
+                                Grillon
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="pages/laiterie/index.html">
+                                Laiterie du Mont-Aiguille
+                            </a>
+                        </li>
+                    </ul>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>Informations</h3>
+
+                    <ul>
+                        <li>
+                            <a href="pages/actualites.html">
+                                Actualités
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="pages/recettes.html">
+                                Recettes
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="pages/professionnels.html">
+                                Professionnels
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="pages/contact.html">
+                                Contact
+                            </a>
+                        </li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    © <span data-current-year></span> DICINA — Tous droits réservés.
+                </p>
+
+                <div class="footer-legal">
+
+                <a href="pages/mentions-legales.html">Mentions légales</a>
+
+                <a href="pages/cgu.html">CGU</a>
+
+                <a href="pages/confidentialite.html">Politique de confidentialité</a>
+
+            </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/header.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="js/maps.js"></script>
+</body>
+
+</html>
